@@ -1,6 +1,6 @@
 package Pedido;
 
 public class Mesa {
-	String estadoMesa = "LIBRE";
+	String estadoMesa = "OCUPADA";
 	
 }
